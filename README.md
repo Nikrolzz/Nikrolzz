@@ -16,4 +16,4 @@
 - [Ссылка на репозиторий с сайтом2](https://github.com/Nikrolzz/MyFsite)
 - [Мой сайт2](https://nikrolzz.github.io/MyFsite/)
 - [Team repos](https://github.com/Devisush/team-work)
-- [Ccылка](https://devisush.github.io/team-work/)
+- [Ccылка на коммандный repos](https://devisush.github.io/team-work/)
