@@ -8,6 +8,7 @@ docker container prune
 ```
 
 Контейнеров не осталось
+
 ![Очистка](/Dockertasks/img/Screenshot_13.png)
 
 # 2. Установка и запуск
