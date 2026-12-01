@@ -13,7 +13,7 @@ docker ps -a
 ```
 
 Контейнеров не осталось.
-![Очистка Docker](/Dockertask/img/Screenshot_9.png)
+![Очистка Docker](/Dockertasks/img/Screenshot_9.png)
 
 
 ## 2. Проверка порта 8088 и запуск контейнера
@@ -24,11 +24,11 @@ docker run -d -p 8088:80 --name welcome-to-docker docker/welcome-to-docker
 docker ps
 ```
 
-![Запуск контейнера](/Dockertask/img/Screenshot_10.png)
+![Запуск контейнера](/Dockertasks/img/Screenshot_10.png)
 
 Открыл http://localhost:8088 в браузере, страница приветствия работает:
 
-![Порт](/Dockertask/img/img3.png)
+![Порт](/Dockertasks/img/img3.png)
 
 
 ## 4. Работа внутри контейнера
@@ -46,9 +46,9 @@ uname -a
 cat /etc/os-release
 ```
 
-![uname](/Dockertask/img/Screenshot_3.png)
+![uname](/Dockertasks/img/Screenshot_3.png)
 
-![os-release](/Dockertask/img/Screenshot_4.png)
+![os-release](/Dockertasks/img/Screenshot_4.png)
 
 Диспетчер ресурсов `top`. Внутри контейнера работают только процессы Nginx (мастер и воркеры):
 
@@ -56,7 +56,7 @@ cat /etc/os-release
 top
 ```
 
-![top](/Dockertask/img/Screenshot_11.png)
+![top](/Dockertasks/img/Screenshot_11.png)
 
 
 Запустил `fastfetch`:
@@ -65,6 +65,6 @@ top
 fastfetch
 ```
 
-![fastfetch](/Dockertask/img/img4.png)
+![fastfetch](/Dockertasks/img/img4.png)
 
 Выход из контейнера: `exit`.
