@@ -24,7 +24,7 @@ echo '<h1>Hello Docker!</h1>' > index.html
 ![Создал](/Dockertasks/img/Screenshot_20.png)
 Чтобы в веб-странице поддерживался русский язык, вставил тэг `<meta charset="UTF-8">` выше основного кода
 
-![Cайт](/Dockertasks/img/Screenshot_21.png)
+![Cайт](/Dockertasks/img/Screenshot_24.png)
 
 
 ### 3. Запустите **Apache** с монтированием папки (для Windows)
