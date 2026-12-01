@@ -6,3 +6,4 @@
 4. [AltlnDOcker](/Dockertasks/AltlnDocker/README.md)
 5. [Apache+StaticSite](/Dockertasks/Apache+StaticSite/README.md)
 6. [Apache](/Dockertasks/Apache/README.md)
+7. [HTTPserverFiles](/Dockertasks/HTTPserverFiles/README.md)
