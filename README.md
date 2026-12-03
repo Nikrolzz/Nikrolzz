@@ -14,13 +14,14 @@
 - [Docker](/docker.md)
 
 ## Самостоятельные работы
-- [Ссылка на репозиторий c cайтом](https://github.com/Nikrolzz/my_site)
-- [Мой_сайт](https://nikrolzz.github.io/my_site/)
-- [Ссылка на репозиторий с сайтом2](https://github.com/Nikrolzz/MyFsite)
-- [Мой сайт2](https://nikrolzz.github.io/MyFsite/)
-- [Team repos](https://github.com/Devisush/team-work)
-- [Ccылка на коммандный repos](https://devisush.github.io/team-work/)
+- [Демонстрационный сайт HTML+CSS](https://github.com/Nikrolzz/my_site)
+- [Ссылка на дем. сайт](https://nikrolzz.github.io/my_site/)
+- [Сайт-визитка](https://github.com/Nikrolzz/MyFsite)
+- [Ссылка на сайт-визитку](https://nikrolzz.github.io/MyFsite/)
+- [Коммандная работа](https://github.com/Devisush/team-work)
+- [Ccылка на коммандный работу](https://devisush.github.io/team-work/)
 
 ## Лабораторные работы
 
 - [Работа_Dockertask](/Dockertasks/README.md)
+
