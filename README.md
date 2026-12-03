@@ -19,7 +19,7 @@
 - [Сайт-визитка](https://github.com/Nikrolzz/MyFsite)
 - [Ссылка на сайт-визитку](https://nikrolzz.github.io/MyFsite/)
 - [Коммандная работа](https://github.com/Devisush/team-work)
-- [Ccылка на коммандный работу](https://devisush.github.io/team-work/)
+- [Ccылка на коммандную работу](https://devisush.github.io/team-work/)
 
 ## Лабораторные работы
 
