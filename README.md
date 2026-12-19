@@ -29,5 +29,5 @@
 ## Пет-проект 
 
 - [PoE2Симулятор_крафта](./poe2-craft-sim/README.md)
-- [Cсылка]()
+- [Cсылка](https://nikrolzz.github.io/Nikrolzz/poe2-craft-sim)
 
