@@ -29,5 +29,5 @@
 ## Пет-проект 
 
 - [PoE2Repository](https://github.com/Nikrolzz/POE2-Craft-Simulator)
-- [Cсылка](https://nikrolzz.github.io/Nikrolzz/poe2-craft-sim)
+
 
