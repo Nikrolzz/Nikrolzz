@@ -26,3 +26,8 @@
 
 - [Работа_Dockertask](/Dockertasks/README.md)
 
+## Пет-проект 
+
+- [PoE2Симулятор_крафта](./poe2-craft-sim/README.md)
+- [Cсылка]()
+

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PoE 2 Crafting Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>PoE 2 — Симулятор крафта</h1>
+
+    <!-- Выбор базы предмета -->
+    <div class="base-selector">
+      <label for="baseSelect">База предмета (iLvl 82):</label>
+      <select id="baseSelect">
+        <option value="bow">Gemini Bow (Боевой лук)</option>
+        <option value="wand">Siphoning Wand (Жезл чародея)</option>
+        <option value="chest">Expert Waxed Jacket (Броня уклонения/энергощита)</option>
+      </select>
+      <button id="saveStashBtn" class="stash-btn">💾 Сохранить в Тайник</button>
+    </div>
+
+    <div class="workspace">
+      <!-- Карточка предмета -->
+      <div class="item-card normal" id="itemCard">
+        <div class="item-header">
+          <div class="item-name" id="itemName">Gemini Bow</div>
+          <div class="item-base" id="itemBase">Боевой лук • Item Level: 82</div>
+        </div>
+        <div class="item-body">
+          <div class="implicit" id="itemImplicit">Добавляет 1 дополнительную стрелу</div>
+          <div class="divider"></div>
+          <div class="mods-list" id="modsList">
+            <div class="empty-hint">Обычный предмет (без свойств)</div>
+          </div>
+          <div class="corrupted-tag hidden" id="corruptedTag">ОСКВЕРНЕНО (CORRUPTED)</div>
+        </div>
+      </div>
+
+      <!-- Панель крафта -->
+      <div class="orbs-panel">
+        <h2>Омены (Ритуалы)</h2>
+        <div class="omens-grid">
+          <button class="omen-btn" data-omen="whittling" title="Следующий Chaos Orb гарантированно удалит свойство самого низкого тира">
+            <strong>Omen of Whittling</strong>
+            <span>Chaos уберёт худший тир</span>
+          </button>
+          <button class="omen-btn" data-omen="greater_exalt" title="Следующий Exalted Orb добавит сразу 2 свойства">
+            <strong>Greater Exaltation</strong>
+            <span>Exalted добавит +2 мода</span>
+          </button>
+        </div>
+
+        <h2>Валюта крафта</h2>
+        <div class="orbs-grid">
+          <button class="orb-btn" data-orb="transmute">
+            <strong>Transmutation</strong>
+            <span>Normal ➔ Magic</span>
+          </button>
+          <button class="orb-btn" data-orb="augment">
+            <strong>Augmentation</strong>
+            <span>+1 мод (Magic)</span>
+          </button>
+          <button class="orb-btn" data-orb="regal">
+            <strong>Regal Orb</strong>
+            <span>Magic ➔ Rare</span>
+          </button>
+          <button class="orb-btn" data-orb="alchemy">
+            <strong>Alchemy Orb</strong>
+            <span>Normal ➔ Rare</span>
+          </button>
+          <button class="orb-btn" data-orb="exalted">
+            <strong>Exalted Orb</strong>
+            <span>+1 мод (Rare)</span>
+          </button>
+          <button class="orb-btn" data-orb="chaos">
+            <strong>Chaos Orb</strong>
+            <span>Замена 1 мода</span>
+          </button>
+          <button class="orb-btn" data-orb="annul">
+            <strong>Annulment</strong>
+            <span>Удалить 1 мод</span>
+          </button>
+          <button class="orb-btn" data-orb="divine">
+            <strong>Divine Orb</strong>
+            <span>Реролл значений</span>
+          </button>
+          <button class="orb-btn vaal" data-orb="vaal">
+            <strong>Vaal Orb</strong>
+            <span>Осквернить</span>
+          </button>
+          <button class="orb-btn scouring" data-orb="reset">
+            <strong>Сбросить базу</strong>
+            <span>Вернуть Normal</span>
+          </button>
+        </div>
+
+        <div class="log-box" id="statusLog">Выберите базу и сферу для начала крафта...</div>
+      </div>
+    </div>
+
+    <!-- Счётчик валюты -->
+    <div class="stats-bar" id="statsBar">Потрачено сфер: 0</div>
+
+    <!-- Тайник сохранённых предметов -->
+    <div class="stash-section">
+      <div class="stash-header">
+        <h2>Тайник (Лучшие крафты)</h2>
+        <button id="clearStashBtn" class="clear-btn">Очистить</button>
+      </div>
+      <div class="stash-grid" id="stashGrid">
+        <div class="empty-hint">Пока пусто. Нажмите «Сохранить в Тайник», чтобы записать удачный предмет.</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
