@@ -1,0 +1,16 @@
+Лабораторные работы по Docker
+
+Навигация по выполненным заданиям и отчётам в папке DokerFile:
+
+1. [HelloDoker](/DokerFile/hello-world/hello-world.md)
+1. [Сайт Nginx](/DokerFile/my-website/my-site.md)
+1. [Простое приложение на Python](/DokerFile/my-python-app/Phyton.md)
+1. [Flask+Python (мини-проект)](/DokerFile/simple_flask_app/Flask+Python_Mini.md)
+1. [Приложение на C# (.NET) с публикацией](/DokerFile/MyApp/dotNet.md)
+1. [Консольное приложение на C++](/DokerFile/cpp-docker/cpp.md)
+1. [Консольное приложение на C++ и FTXUI](/DokerFile/cpp-ftxui/ftxui.md)
+1. [Wow - консольное псевдографическое приложение на C++ и FTXUI](/DokerFile/ftxui-wow/ftxui_wow.md)
+1. [Оконное приложение на C++ и FLTK](/DokerFile/cpp-fltk/cpp_fltk.md)
+1. [Приложение на Rust](/DokerFile/rust-docker/Rust.md)
+
+
