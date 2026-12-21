@@ -25,6 +25,7 @@
 ## Лабораторные работы
 
 - [Работа_Dockertask](/Dockertasks/README.md)
+- [Работа_DockerFile](/DokerFile/README.md)
 
 ## Пет-проект 
 
