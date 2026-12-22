@@ -15,3 +15,8 @@
 1. [Приложение на Ruby](/DokerFile/ruby-app/Ruby.md)
 1. [Приложение на PHP](/DokerFile/php-docker/php.md)
 1. [Node.JS](/DokerFile/my-node-app/Node_js.md)
+1. [Приложение на TypeScript](/DokerFile/my-ts-app/TypeScript.md)
+1. [Pascal](/DokerFile/pascal-app/Pascal.md)
+1. [Java](/DokerFile/my-java-app/java.md)
+1. [Qt5/C++](/DokerFile/qt-docker-app/cppQt5.md)
+1. [Qt6/C++](/DokerFile/qt6-docker-app/cppQt6.md)
