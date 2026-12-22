@@ -12,7 +12,6 @@
 - [Git](./git.md)
 - [WorkBash](/Linux/TaskBash/README.md)
 - [Docker](/docker.md)
-- [Bitwise_&Base_converter](/bit-calculator/README.md)
 
 ## Самостоятельные работы
 - [Демонстрационный сайт HTML+CSS](https://github.com/Nikrolzz/my_site)
@@ -21,6 +20,7 @@
 - [Ссылка на сайт-визитку](https://nikrolzz.github.io/MyFsite/)
 - [Коммандная работа](https://github.com/Devisush/team-work)
 - [Ccылка на коммандную работу](https://devisush.github.io/team-work/)
+- [Bitwise_&Base_converter](/bit-calculator/README.md)
 
 ## Лабораторные работы
 
