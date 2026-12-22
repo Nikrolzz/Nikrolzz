@@ -1,0 +1,5 @@
+FROM postgres:16-alpine
+ENV POSTGRES_USER=student
+ENV POSTGRES_PASSWORD=studentpass
+ENV POSTGRES_DB=labdb
+EXPOSE 5432

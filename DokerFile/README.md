@@ -20,3 +20,9 @@
 1. [Java](/DokerFile/my-java-app/java.md)
 1. [Qt5/C++](/DokerFile/qt-docker-app/cppQt5.md)
 1. [Qt6/C++](/DokerFile/qt6-docker-app/cppQt6.md)
+
+Cамостоятельно : 
+
+1. [PostgreSQL + Adminer](/DokerFile/pg-adminer/pg-adminer.md)
+1. [PostgreSQL + pgAdmin](/DokerFile/pg-pgadmin/pg-pgadmin.md)
+1. [PostgreSQL + CloudBeaver](/DokerFile/pg-cloudbeaver/pg-cloudbeaver.md)
